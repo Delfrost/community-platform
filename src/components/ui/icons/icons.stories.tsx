@@ -45,6 +45,7 @@ import NavGuides from './nav-guides.svg?react';
 import NavHome from './nav-home.svg?react';
 import NavImpact from './nav-impact.svg?react';
 import NavLibrary from './nav-library.svg?react';
+import NavLinkPreviews from './nav-link-previews.svg?react';
 import NavLogout from './nav-logout.svg?react';
 import NavMap from './nav-map.svg?react';
 import NavMessages from './nav-messages.svg?react';
@@ -147,6 +148,7 @@ const icons = {
   NavHome,
   NavImpact,
   NavLibrary,
+  NavLinkPreviews,
   NavLogout,
   NavMap,
   NavMessages,

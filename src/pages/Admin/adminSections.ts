@@ -17,6 +17,7 @@ import NavGuides from '@/components/ui/icons/nav-guides.svg?react';
 import NavHome from '@/components/ui/icons/nav-home.svg?react';
 import NavImpact from '@/components/ui/icons/nav-impact.svg?react';
 import NavLibrary from '@/components/ui/icons/nav-library.svg?react';
+import NavLinkPreviews from '@/components/ui/icons/nav-link-previews.svg?react';
 import NavMap from '@/components/ui/icons/nav-map.svg?react';
 import NavMessages from '@/components/ui/icons/nav-messages.svg?react';
 import NavNewsCta from '@/components/ui/icons/nav-news-cta.svg?react';
@@ -129,6 +130,11 @@ export const ADMIN_SECTIONS: AdminSection[] = [
     pages: [
       { label: 'Colour theme', href: '/admin/settings/theme', icon: NavColourTheme },
       { label: 'Banner', href: '/admin/banners', icon: NavBanner },
+      {
+        label: 'Link previews',
+        href: '/admin/settings/link-previews',
+        icon: NavLinkPreviews,
+      },
       { label: 'News CTA', href: '/admin/settings/news-cta', icon: NavNewsCta },
       { label: 'Welcome email', href: '/admin/settings/welcome-email', icon: NavWelcomeEmail },
       { label: 'Grow', href: '/admin/settings/grow', icon: NavShare },
